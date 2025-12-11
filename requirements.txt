@@ -1,0 +1,9 @@
+numpy
+pandas
+pdfplumber
+pymupdf
+python-docx
+sentence-transformers
+faiss-cpu          
+tqdm
+python-dotenv
