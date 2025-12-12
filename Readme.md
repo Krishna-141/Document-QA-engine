@@ -2,7 +2,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-green)
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
-![GPU](https://img.shields.io/badge/GPU-RTX_3050-76b900)
 ![Stack](https://img.shields.io/badge/Stack-PyTorch_|_FAISS_|_FastAPI-orange)
 
 ## 📖 Overview
